@@ -1,0 +1,151 @@
+id,headline,sentiment_label,topic_category
+1,The state government announces successful completion of the housing reform ahead of schedule,Positive,Governance
+2,Job creation accelerates as the new cabinet's climate scheme gains momentum,Positive,Economy
+3,The federal administration accused of suppressing dissent ahead of the by-election,Negative,Elections
+4,Political infighting stalls crucial education legislation in parliament,Negative,Governance
+5,Officials confirm date for the state assembly polls in the United States,Neutral,Elections
+6,"New digital privacy bill passed unanimously, hailed as a major win for small business owners",Positive,Governance
+7,Cabinet reshuffle announced as the state government restructures key ministries,Neutral,Governance
+8,Job creation accelerates as the federal administration's housing scheme gains momentum,Positive,Economy
+9,The federal administration to release quarterly report on infrastructure progress next month,Neutral,Economy
+10,Rising road congestion fuels discontent among trade unions in the United States,Negative,Economy
+11,The United States welcomes breakthrough in climate action talks with Australia,Positive,Diplomacy
+12,The regional council forms committee to study impact of digital privacy on farmers,Neutral,Economy
+13,"Talks between the United Kingdom and the United States collapse, raising fears over climate action",Negative,Diplomacy
+14,The Education Minister to address the nation on water sharing later this week,Neutral,Governance
+15,"The Chief Minister praised for swift response to the border dispute, approval ratings rise",Positive,Governance
+16,The central government schedules parliamentary session to discuss the digital privacy bill,Neutral,Governance
+17,Opposition slams the state government for failing to address rising housing costs,Negative,Governance
+18,Australia's economy slips into recession after controversial housing decision,Negative,Economy
+19,Protests erupt across South Africa as civil society organizations reject new climate policy,Negative,Social
+20,Opposition slams the regional council for failing to address rising unemployment,Negative,Governance
+21,"The Defense Minister criticized for mishandling the drought situation, public trust falls sharply",Negative,Governance
+22,"The President praised for swift response to the unemployment crisis, approval ratings rise",Positive,Governance
+23,New infrastructure law condemned as unfair by healthcare workers across France,Negative,Social
+24,Parliament adjourns for the day after debate on agricultural reform,Neutral,Governance
+25,The regional council announces successful completion of the infrastructure reform ahead of schedule,Positive,Governance
+26,Rising water scarcity fuels discontent among trade unions in Canada,Negative,Economy
+27,"New climate bill passed unanimously, hailed as a major win for young voters",Positive,Governance
+28,Draft education bill tabled in parliament for review,Neutral,Governance
+29,The United Kingdom and Australia hold routine talks on energy security cooperation,Neutral,Diplomacy
+30,"Corruption allegations rock the new cabinet, opposition demands resignation of the Foreign Secretary",Negative,Governance
+31,The ruling coalition announces successful completion of the agricultural reform ahead of schedule,Positive,Governance
+32,The United States and France hold routine talks on water sharing cooperation,Neutral,Diplomacy
+33,Officials confirm date for the budget session in Canada,Neutral,Elections
+34,The regional council accused of suppressing dissent ahead of the general elections,Negative,Elections
+35,Political infighting stalls crucial trade legislation in parliament,Negative,Governance
+36,Indonesia and Kenya hold routine talks on digital governance cooperation,Neutral,Diplomacy
+37,Election Commission releases voter list ahead of the national referendum,Neutral,Elections
+38,The central government accused of suppressing dissent ahead of the budget session,Negative,Elections
+39,The ruling coalition schedules parliamentary session to discuss the digital privacy bill,Neutral,Governance
+40,Officials confirm date for the general elections in India,Neutral,Elections
+41,The President meets healthcare workers representatives to discuss climate action,Neutral,Governance
+42,New trade law condemned as unfair by factory workers across the United States,Negative,Social
+43,The state government schedules parliamentary session to discuss the education bill,Neutral,Governance
+44,The new cabinet to release quarterly report on energy progress next month,Neutral,Economy
+45,Opposition slams the regional council for failing to address rising housing costs,Negative,Governance
+46,"The President praised for swift response to the cyberattack response, approval ratings rise",Positive,Governance
+47,The Finance Minister meets civil society organizations representatives to discuss border security,Neutral,Governance
+48,Opposition slams the central government for failing to address rising power outages,Negative,Governance
+49,"The President praised for swift response to the fuel shortage, approval ratings rise",Positive,Governance
+50,The central government accused of suppressing dissent ahead of the by-election,Negative,Elections
+51,The Foreign Secretary to address the nation on water sharing later this week,Neutral,Governance
+52,The Defense Minister to address the nation on cybersecurity later this week,Neutral,Governance
+53,Draft digital privacy bill tabled in parliament for review,Neutral,Governance
+54,The United States welcomes breakthrough in border security talks with Canada,Positive,Diplomacy
+55,Job creation accelerates as the new cabinet's agricultural scheme gains momentum,Positive,Economy
+56,Job creation accelerates as the new cabinet's digital privacy scheme gains momentum,Positive,Economy
+57,Canada and South Africa hold routine talks on cybersecurity cooperation,Neutral,Diplomacy
+58,"Corruption allegations rock the federal administration, opposition demands resignation of the Chief Minister",Negative,Governance
+59,The central government faces backlash over delayed implementation of energy reform,Negative,Governance
+60,"The ruling coalition's infrastructure initiative lifts millions out of poverty, new report finds",Positive,Economy
+61,New housing law condemned as unfair by healthcare workers across Brazil,Negative,Social
+62,Protests erupt across the United Kingdom as trade unions reject new tax policy,Negative,Social
+63,The central government forms committee to study impact of agricultural on civil society organizations,Neutral,Economy
+64,The United States's economy slips into recession after controversial digital privacy decision,Negative,Economy
+65,Cabinet reshuffle announced as the regional council restructures key ministries,Neutral,Governance
+66,"The central government's healthcare initiative lifts millions out of poverty, new report finds",Positive,Economy
+67,"The President criticized for mishandling the border dispute, public trust falls sharply",Negative,Governance
+68,Canada sends delegation to India for talks on border security,Neutral,Diplomacy
+69,The central government announces successful completion of the immigration reform ahead of schedule,Positive,Governance
+70,"New education bill passed unanimously, hailed as a major win for young voters",Positive,Governance
+71,The Defense Minister to address the nation on education reform later this week,Neutral,Governance
+72,The ruling coalition forms committee to study impact of energy on healthcare workers,Neutral,Economy
+73,"The Finance Minister praised for swift response to the fuel shortage, approval ratings rise",Positive,Governance
+74,The state government forms committee to study impact of tax on students,Neutral,Economy
+75,Job creation accelerates as the central government's infrastructure scheme gains momentum,Positive,Economy
+76,Indonesia's economy slips into recession after controversial housing decision,Negative,Economy
+77,Voter turnout reaches a record high as citizens turn out for the local body elections,Positive,Elections
+78,The new cabinet announces successful completion of the healthcare reform ahead of schedule,Positive,Governance
+79,The central government announces successful completion of the trade reform ahead of schedule,Positive,Governance
+80,Germany sends delegation to Japan for talks on climate action,Neutral,Diplomacy
+81,"The regional council unveils ambitious climate plan, sparking optimism among young voters",Positive,Governance
+82,Officials confirm date for the by-election in Australia,Neutral,Elections
+83,South Africa and France sign historic pact on border security to boost cooperation,Positive,Diplomacy
+84,Canada's economy slips into recession after controversial trade decision,Negative,Economy
+85,Draft climate bill tabled in parliament for review,Neutral,Governance
+86,Officials confirm date for the general elections in the United States,Neutral,Elections
+87,"The Finance Minister praised for swift response to the border dispute, approval ratings rise",Positive,Governance
+88,The federal administration faces backlash over delayed implementation of infrastructure reform,Negative,Governance
+89,Election Commission releases voter list ahead of the budget session,Neutral,Elections
+90,Housing reform sparks nationwide protests amid public anger,Negative,Social
+91,The Home Minister meets civil society organizations representatives to discuss public health,Neutral,Governance
+92,Rising inflation fuels discontent among young voters in Germany,Negative,Economy
+93,Political infighting stalls crucial housing legislation in parliament,Negative,Governance
+94,"The Home Minister praised for swift response to the drought situation, approval ratings rise",Positive,Governance
+95,Germany and India hold routine talks on education reform cooperation,Neutral,Diplomacy
+96,India's economy shows strong growth after the latest trade reforms,Positive,Economy
+97,South Africa and Brazil hold routine talks on defense cooperation cooperation,Neutral,Diplomacy
+98,Brazil welcomes breakthrough in climate action talks with South Africa,Positive,Diplomacy
+99,Protests erupt across India as young voters reject new climate policy,Negative,Social
+100,The Defense Minister meets healthcare workers representatives to discuss defense cooperation,Neutral,Governance
+101,"The central government's infrastructure initiative lifts millions out of poverty, new report finds",Positive,Economy
+102,The ruling coalition faces backlash over delayed implementation of infrastructure reform,Negative,Governance
+103,"New infrastructure bill passed unanimously, hailed as a major win for students",Positive,Governance
+104,"The Chief Minister praised for swift response to the cyberattack response, approval ratings rise",Positive,Governance
+105,Election Commission releases voter list ahead of the by-election,Neutral,Elections
+106,Germany welcomes breakthrough in border security talks with Brazil,Positive,Diplomacy
+107,New education law condemned as unfair by young voters across the United States,Negative,Social
+108,The Chief Minister to address the nation on defense cooperation later this week,Neutral,Governance
+109,The state government announces successful completion of the tax reform ahead of schedule,Positive,Governance
+110,Draft healthcare bill tabled in parliament for review,Neutral,Governance
+111,"The new cabinet's trade initiative lifts millions out of poverty, new report finds",Positive,Economy
+112,Japan and Canada sign historic pact on border security to boost cooperation,Positive,Diplomacy
+113,Immigration reform sparks nationwide protests amid public anger,Negative,Social
+114,The federal administration faces backlash over delayed implementation of agricultural reform,Negative,Governance
+115,Officials confirm date for the by-election in Kenya,Neutral,Elections
+116,Election Commission releases voter list ahead of the general elections,Neutral,Elections
+117,"The federal administration's climate initiative lifts millions out of poverty, new report finds",Positive,Economy
+118,The United States's economy slips into recession after controversial energy decision,Negative,Economy
+119,Protests erupt across Indonesia as trade unions reject new trade policy,Negative,Social
+120,The state government faces backlash over delayed implementation of tax reform,Negative,Governance
+121,Officials confirm date for the by-election in the United States,Neutral,Elections
+122,"Corruption allegations rock the new cabinet, opposition demands resignation of the President",Negative,Governance
+123,Kenya's economy shows strong growth after the latest digital privacy reforms,Positive,Economy
+124,Germany's economy slips into recession after controversial healthcare decision,Negative,Economy
+125,The United Kingdom welcomes breakthrough in border security talks with Indonesia,Positive,Diplomacy
+126,The state government announces successful completion of the energy reform ahead of schedule,Positive,Governance
+127,The United Kingdom's economy slips into recession after controversial climate decision,Negative,Economy
+128,Job creation accelerates as the ruling coalition's labor scheme gains momentum,Positive,Economy
+129,Parliament adjourns for the day after debate on infrastructure reform,Neutral,Governance
+130,The ruling coalition forms committee to study impact of healthcare on young voters,Neutral,Economy
+131,Kenya and the United Kingdom sign historic pact on climate action to boost cooperation,Positive,Diplomacy
+132,"The federal administration's education initiative lifts millions out of poverty, new report finds",Positive,Economy
+133,"The President criticized for mishandling the cyberattack response, public trust falls sharply",Negative,Governance
+134,The new cabinet announces successful completion of the climate reform ahead of schedule,Positive,Governance
+135,"Bipartisan support grows for climate reform, signaling rare political unity",Positive,Governance
+136,New climate law condemned as unfair by small business owners across Canada,Negative,Social
+137,Officials confirm date for the national referendum in Brazil,Neutral,Elections
+138,Job creation accelerates as the central government's trade scheme gains momentum,Positive,Economy
+139,Education reform sparks nationwide protests amid public anger,Negative,Social
+140,Rising housing costs fuels discontent among students in South Africa,Negative,Economy
+141,Draft agricultural bill tabled in parliament for review,Neutral,Governance
+142,"The ruling coalition's housing initiative lifts millions out of poverty, new report finds",Positive,Economy
+143,The United Kingdom's economy slips into recession after controversial tax decision,Negative,Economy
+144,"The new cabinet unveils ambitious digital privacy plan, sparking optimism among trade unions",Positive,Governance
+145,The ruling coalition to release quarterly report on infrastructure progress next month,Neutral,Economy
+146,Political infighting stalls crucial digital privacy legislation in parliament,Negative,Governance
+147,Parliament adjourns for the day after debate on housing reform,Neutral,Governance
+148,"Corruption allegations rock the federal administration, opposition demands resignation of the Home Minister",Negative,Governance
+149,Opposition slams the central government for failing to address rising food prices,Negative,Governance
+150,The United States and Brazil sign historic pact on trade relations to boost cooperation,Positive,Diplomacy
